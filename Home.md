@@ -8,3 +8,31 @@ This project is a research activity to address the following hypothesis:
 
 ### What does success look like?
 
+Actionable insight is gained from 'listening into' conversations of people in natural situations.
+
+Actionable is defined as:
+
+1. Ability to identify an 'intent' and 'product' from the spoken conversations
+2. Ability to link the 'product' to a brand
+3. Ability to abstract meaningful 'sentiment' or 'conversational context' from the time period in which the 'product' was discussed.
+4. Ability to turn the data gained above into a marketing 'next step'
+
+
+
+
+The future of technology resides, in the large part, in the discovery of new interactions. In the coming 30 years, anything that is not intensely interactive will be considered broken - Kevin Kelly
+
+
+What could a marketer learn from listening to our conversations?
+
+Build a listening service.
+
+Translate it to text
+
+Run through an intent and subject mapper
+
+Brand and product identification.
+
+Identify shopping opportunities and other demands/needs
+
+Integrate with Indix to see what could be found of interest just by listening to background noise.
