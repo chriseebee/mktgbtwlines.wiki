@@ -1,5 +1,7 @@
 # Welcome
 
+The future of technology resides, in the large part, in the discovery of new interactions. In the coming 30 years, anything that is not intensely interactive will be considered broken - Kevin Kelly
+
 ## Introduction
 
 This project is a research activity to address the following hypothesis:
@@ -17,17 +19,22 @@ Actionable is defined as:
 3. Ability to abstract meaningful 'sentiment' or 'conversational context' from the time period in which the 'product' was discussed.
 4. Ability to turn the data gained above into a marketing 'next step'
 
+### What does success look like?
 
 
 
-The future of technology resides, in the large part, in the discovery of new interactions. In the coming 30 years, anything that is not intensely interactive will be considered broken - Kevin Kelly
+# Approach
+
+## Steps
+
+### Build a service that can listen into conversations in a room
 
 
-What could a marketer learn from listening to our conversations?
 
-Build a listening service.
+### Translate it to text
 
-Translate it to text
+
+### Translate it to text
 
 Run through an intent and subject mapper
 
