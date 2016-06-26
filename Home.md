@@ -47,6 +47,15 @@ I will use a library like the following to parse the text into meaningful struct
 - https://github.com/stanfordnlp/CoreNLP
 - https://opennlp.apache.org
 
+According to [ref-001], there are three types of searches:
+
+1. Informational – searches performed to answer questions or learn something
+2. Navigational – searches performed to locate a specific website
+3. Transactional – searches performed to buy something
+
+Traditionally (and according to this reference) transactional searches contain the keywords that show most commercial intent with words such as 'buy' or 'deal'
+
+However, in this study, we are looking for more abstract commercial intents
 
 ### Brand and product identification.
 
@@ -55,3 +64,9 @@ I will use a library like the following to parse the text into meaningful struct
 ### Find Products
 
 I will integrate with Indix to find products that could meet the demand identified and return that to the subjects
+
+
+
+# References
+
+1. ref-001: http://www.wordstream.com/blog/ws/2014/06/30/commercial-intent-keywords
