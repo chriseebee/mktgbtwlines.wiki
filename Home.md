@@ -108,6 +108,7 @@ We shall look at lists of keywords to start with, such as:
 
 - http://nichehacks.com/buyer-keywords-list/
 
+Whilst the code is the primary output of this work, a theoretical model for identification of 'discovery intent' in natural language will be documented that could help others, independent of this implementation.
 
 ### Brand and product identification.
 
