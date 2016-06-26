@@ -42,7 +42,11 @@ This service will translate the speech into text.
 
 ### Run through an intent and subject mapper
 
-I will use a library like https://github.com/stanfordnlp/CoreNLP to parse the text into meaningful structure
+I will use a library like the following to parse the text into meaningful structure:
+
+- https://github.com/stanfordnlp/CoreNLP
+- https://opennlp.apache.org
+
 
 ### Brand and product identification.
 
