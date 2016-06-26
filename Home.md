@@ -8,6 +8,12 @@ This project is a research activity to address the following hypothesis:
 
 'By listening to what individuals (and the collective) say (in real worlds and in real situations), brands can learn more about their potential customers and what they are 'searching' for in life' 
 
+The intention of this project is to create something that is useful and that can be open sourced, hence the reason for hosting on GitHub.
+
+At present (for those reading and wondering), this project is public and I will accept pull requests if you are really interested, but this will be an exception as opposed to something I am anticipating managing.
+
+The primary reason for that is that this project is starting out as a research piece of work for a course in marketing technology and should be my own work.
+
 ### What does success look like?
 
 Actionable insight is gained from 'listening into' conversations of people in natural situations.
