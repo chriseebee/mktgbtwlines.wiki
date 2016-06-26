@@ -55,7 +55,13 @@ According to [ref-001], there are three types of searches:
 
 Traditionally (and according to this reference) transactional searches contain the keywords that show most commercial intent with words such as 'buy' or 'deal'
 
-However, in this study, we are looking for more abstract commercial intents
+However, in this study, we are looking for more abstract commercial intents that identify the subject as being in the exploration or consideration phase, with words like:
+
+- like
+- want
+- list
+- wishlist
+- 
 
 ### Brand and product identification.
 
