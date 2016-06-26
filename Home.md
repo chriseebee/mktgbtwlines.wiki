@@ -42,8 +42,12 @@ This service will translate the speech into text.
 
 ### Run through an intent and subject mapper
 
+I will use a library like https://github.com/stanfordnlp/CoreNLP to parse the text into meaningful structure
+
 ### Brand and product identification.
 
 ### Identify shopping opportunities and other demands/needs
 
-### Integrate with Indix to see what could be found of interest just by listening to background noise.
+### Find Products
+
+I will integrate with Indix to find products that could meet the demand identified and return that to the subjects
