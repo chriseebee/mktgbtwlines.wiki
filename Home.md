@@ -28,21 +28,22 @@ Actionable is defined as:
 
 ### Build a service that can listen into conversations in a room
 
-This will be undertaken using a Raspberry Pi, with a sensitive microphone. A service will record from the microphone into flac files or similar for streaming to IBM Watson speech to text service via the Java SDK:
+This will be undertaken using a Raspberry Pi, with a sensitive microphone. A service will record from the microphone into flac files or similar for streaming
+
+
+### Translate it to text
+
+The files created from the inbound mic will be streamed to IBM Watson speech to text service via the Java SDK:
 
 https://github.com/watson-developer-cloud/java-sdk
 
+This service will translate the speech into text.
 
 
-### Translate it to text
+### Run through an intent and subject mapper
 
+### Brand and product identification.
 
-### Translate it to text
+### Identify shopping opportunities and other demands/needs
 
-Run through an intent and subject mapper
-
-Brand and product identification.
-
-Identify shopping opportunities and other demands/needs
-
-Integrate with Indix to see what could be found of interest just by listening to background noise.
+### Integrate with Indix to see what could be found of interest just by listening to background noise.
