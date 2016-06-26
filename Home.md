@@ -19,7 +19,6 @@ Actionable is defined as:
 3. Ability to abstract meaningful 'sentiment' or 'conversational context' from the time period in which the 'product' was discussed.
 4. Ability to turn the data gained above into a marketing 'next step'
 
-### What does success look like?
 
 
 
@@ -28,6 +27,10 @@ Actionable is defined as:
 ## Steps
 
 ### Build a service that can listen into conversations in a room
+
+This will be undertaken using a Raspberry Pi, with a sensitive microphone. A service will record from the microphone into flac files or similar for streaming to IBM Watson speech to text service via the Java SDK:
+
+https://github.com/watson-developer-cloud/java-sdk
 
 
 
