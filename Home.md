@@ -20,7 +20,17 @@ Actionable is defined as:
 4. Ability to turn the data gained above into a marketing 'next step'
 
 
+Fundamentally though success will be based around whether we can provide a service that adds value above and beyond the subject simply going to Google or even direct to Amazon.
 
+So, the service will be scored by the subject on whether there are instances of ‘discovery intent’ that are raised which the subject either forgot or was not aware of in their speech, which when reminded of it has proven useful.
+
+# Out of Scope
+
+It will not be possible to:
+
+1. Include true context on the subject such as that gained from a login state
+2. Access to situational context such as location, diary, etc will not be included
+3. 
 
 # Approach
 
@@ -28,8 +38,11 @@ Actionable is defined as:
 
 ### Build a service that can listen into conversations in a room
 
-This will be undertaken using a Raspberry Pi, with a sensitive microphone. A service will record from the microphone into flac files or similar for streaming
+This will be undertaken using a Raspberry Pi, with a sensitive microphone. A service will record from the microphone into flac files or similar on a permanent basis, or triggered by a sensor (TBC).
 
+### Identification
+
+It would be nice to be able to recognise in a two adult household, who was speaking and respond accordingly to that.
 
 ### Translate it to text
 
@@ -63,9 +76,50 @@ However, in this study, we are looking for more abstract commercial intents that
 - wishlist
 - 
 
+There are also more detailed product keywords, including:
+
+- Review
+- Best
+- Top 10
+- Specific brand name ('Nike' or 'Toshiba')
+- Specific product ('Macbook Pro' or 'Samsung Galaxy')
+- Product category ('Wordpress hosting' or 'tennis shoes')
+- Cheap
+- Affordable
+- Comparison
+
+
+We would also look to include and respond to informational intents such as
+
+- how to
+- i'd really like
+- I need
+
+with focus being applied to those supported by adverbs like 'really'.
+
+
+We shall look at lists of keywords to start with, such as: 
+
+- http://nichehacks.com/buyer-keywords-list/
+
+
 ### Brand and product identification.
 
+We will use a set of well known brands, websites and products to identify specific desires amongst the subject(s).
+
+The identification will also need to identify attributes of products or brands that are raised to further refine the search process.
+
+### Context
+
+Why is the person in need of something? 
+
+Are they going on holiday or have a birthday coming up? 
+
+In order to extract this, purely from speech will be difficult, but we will see what we can extract by using keywords temporally linked to intent to refine our understanding.
+
 ### Identify shopping opportunities and other demands/needs
+
+The trick to making this work will be the ability to identify demand where explicit requests for something have not been made. Reading between the lines early in an exploratory phase of a subject is the goal here.
 
 ### Find Products
 
@@ -76,3 +130,19 @@ I will integrate with Indix to find products that could meet the demand identifi
 # References
 
 1. ref-001: http://www.wordstream.com/blog/ws/2014/06/30/commercial-intent-keywords
+
+
+
+
+# Plan
+
+TBC
+
+# User Stories
+
+I will collect user stories in BDD style and code against these
+
+# Training data
+
+I will likely need training data to help any model work. Need to think about how I get that.
+
