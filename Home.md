@@ -36,7 +36,6 @@ It will not be possible to:
 
 1. Include true context on the subject such as that gained from a login state
 2. Access to situational context such as location, diary, etc will not be included
-3. 
 
 # Approach
 
