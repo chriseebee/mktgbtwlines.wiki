@@ -8,5 +8,7 @@ To begin with you will need to clone this Google samples project for the Speech 
 
 The most important steps to getting this working for me have been not using the out of the box StreamingRecognizeClient class, which was not setup for what I wanted, so i created my own.
 
-The project requires building via Maven as per the instructions to a JAR that must be referenced by my custom client on the CLASSPATH.
+The project requires building via Maven as per the instructions to a JAR that must be referenced by this project on the CLASSPATH.
+
+Furthermore, don't forget the pre-requisite for adding the google credentials as an environment variable. If you want to run the unit tests in Eclipse, then you need to set the environment variable GOOGLE_APPLICATION_CREDENTIALS=/path/to/your/credentials-key.json in the Eclipse Run Configurations -> Environment Tab
 
