@@ -49,23 +49,19 @@ It will not be possible to:
 
 The first element to this service is a microphone listener, which uses the standard Java sound interfaces to connect to the [TargetDataLine](https://docs.oracle.com/javase/8/docs/api/javax/sound/sampled/TargetDataLine.html). The microphone volume is monitored constantly for above ambient (set by a threshold) levels. When sound jumps above the threshold, then the audio recorder kicks in, recording a chunk of data from the [AudioInputStream](https://docs.oracle.com/javase/8/docs/api/javax/sound/sampled/AudioInputStream.html) into a byte buffer which is passed on a queue to the next stage in the pipeline.
 
+### Identification
+
+It would be nice to be able to recognise in a two adult household, who was speaking and respond accordingly to that. THIS IS NOT BUILT YET.
+
 ### Convert the speech audio to text
 
 Using the byte array chunks passed to a thread for processing by Google Speech API v1. This service takes the binary audio and converts it to a piece of text. 
 
-### Identification
+I also tested IBM Watson speech to text service via the Java SDK: https://github.com/watson-developer-cloud/java-sdk, but it was not as accurate as Google...
 
-It would be nice to be able to recognise in a two adult household, who was speaking and respond accordingly to that.
+### NLP Pipeline
 
-### Translate it to text
-
-The files created from the inbound mic will be streamed to IBM Watson speech to text service via the Java SDK:
-
-https://github.com/watson-developer-cloud/java-sdk
-
-This service will translate the speech into text.
-
-
+Once we have a chunk of text back from Google, i put that in another queue for pickup by 
 ### Run through an intent and subject mapper
 
 I will use a library like the following to parse the text into meaningful structure:
