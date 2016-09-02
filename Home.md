@@ -61,7 +61,16 @@ I also tested IBM Watson speech to text service via the Java SDK: https://github
 
 ### NLP Pipeline
 
-Once we have a chunk of text back from Google, i put that in another queue for pickup by 
+Once we have a chunk of text back from Google, i put that in another queue for pickup by the [Stanford NLP Core toolkit](http://stanfordnlp.github.io/CoreNLP/)
+
+This is super neat to work with and it does the following jobs for me at the moment:
+
+1. Breaks text into sentences
+2. For each sentence, parses and applies the Parts of Speech tags which are really important.
+
+#### Custom Named Entity Recognition
+
+Once 
 ### Run through an intent and subject mapper
 
 I will use a library like the following to parse the text into meaningful structure:
