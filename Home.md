@@ -68,15 +68,19 @@ This is super neat to work with and it does the following jobs for me at the mom
 1. Breaks text into sentences
 2. For each sentence, parses and applies the Parts of Speech tags which are really important.
 
-#### Custom Named Entity Recognition
+#### Custom Named Entity Recognition (NER)
 
-Once 
-### Run through an intent and subject mapper
+Initially i tried using the Stanford NER, even looking to train my own entity model, but this did not look like a good route forwards at this time. Instead, i have built a basic NER model based on lists of products and brands. It's rudimentary, but works for now. There's plenty of scope for improving this later.
 
-I will use a library like the following to parse the text into meaningful structure:
+If the sentence contains one or more nouns then these words/phrases are pushed through the NER model and if recognised, then the sentence is deemed interesting to us. At that point I gather a bit more information about the sentence:
 
-- https://github.com/stanfordnlp/CoreNLP
-- https://opennlp.apache.org
+#### Sentiment Analysis
+
+Again, i looked at the Stanford Semantic annotator, but the quality of the output was not great, so i now have the service sending the sentences to the [IBM Alchemy Language - Sentiment API](https://www.ibm.com/watson/developercloud/alchemy-language/api/v1/#sentiment). 
+
+The accuracy of this, based on a small number of tests is significantly better.
+
+#### Intent Mapping (NOT YET IMPLEMENTED)
 
 According to [ref-001], there are three types of searches:
 
@@ -122,13 +126,9 @@ We shall look at lists of keywords to start with, such as:
 
 Whilst the code is the primary output of this work, a theoretical model for identification of 'discovery intent' in natural language will be documented that could help others, independent of this implementation.
 
-### Brand and product identification.
 
-We will use a set of well known brands, websites and products to identify specific desires amongst the subject(s).
 
-The identification will also need to identify attributes of products or brands that are raised to further refine the search process.
-
-### Context
+### Context (FUTURE ENHANCEMENT)
 
 Why is the person in need of something? 
 
@@ -136,11 +136,11 @@ Are they going on holiday or have a birthday coming up?
 
 In order to extract this, purely from speech will be difficult, but we will see what we can extract by using keywords temporally linked to intent to refine our understanding.
 
-### Identify shopping opportunities and other demands/needs
+### Identify shopping opportunities and other demands/needs (FUTURE ENHANCEMENT)
 
 The trick to making this work will be the ability to identify demand where explicit requests for something have not been made. Reading between the lines early in an exploratory phase of a subject is the goal here.
 
-### Find Products
+### Find Products (FUTURE ENHANCEMENT)
 
 I will integrate with Indix to find products that could meet the demand identified and return that to the subjects
 
