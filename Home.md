@@ -39,11 +39,19 @@ It will not be possible to:
 
 # Approach
 
+## Principles
+
+1. Build the processing steps as a pipeline, with as much asynchronous activity passed on via threads and queue's. The main reason for this is that the audio recordings may need to happen continuously, but not be blocked by long running analysis processes in the background. There may be better ways, but for now this felt at least clean to me. I will revisit in the future.
+
 ## Steps
 
 ### Build a service that can listen into conversations in a room
 
-This will be undertaken using a Raspberry Pi, with a sensitive microphone. A service will record from the microphone into flac files or similar on a permanent basis, or triggered by a sensor (TBC).
+The first element to this service is a microphone listener, which uses the standard Java sound interfaces to connect to the [TargetDataLine](https://docs.oracle.com/javase/8/docs/api/javax/sound/sampled/TargetDataLine.html). The microphone volume is monitored constantly for above ambient (set by a threshold) levels. When sound jumps above the threshold, then the audio recorder kicks in, recording a chunk of data from the [AudioInputStream](https://docs.oracle.com/javase/8/docs/api/javax/sound/sampled/AudioInputStream.html) into a byte buffer which is passed on a queue to the next stage in the pipeline.
+
+### Convert the speech audio to text
+
+Using the byte array chunks passed to a thread for processing by Google Speech API v1. This service takes the binary audio and converts it to a piece of text. 
 
 ### Identification
 
@@ -151,4 +159,3 @@ I will collect user stories in BDD style and code against these
 # Training data
 
 I will likely need training data to help any model work. Need to think about how I get that.
-
